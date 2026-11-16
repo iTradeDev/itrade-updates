@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "version": "2.2.7",
-  "build": 53,
-  "packageUrl": "https://github.com/iTradeDev/itrade-updates/releases/download/v2.2.7-build53/iTradeDashboard_Update_V2.2.7_build53.zip",
-  "sha256": "e437ab897a512f839e3498e36743e33ed7a3168341c904c3f8adfad488cbc046",
-  "size": 29449628,
-  "notes": "widget scroll bar improved",
+  "build": 55,
+  "packageUrl": "https://github.com/iTradeDev/itrade-updates/releases/download/v2.2.7-build55/iTradeDashboard_Update_V2.2.7_build55.zip",
+  "sha256": "566131872b85a6c530b73a2ddb9538f4db98d7a0f11dc848b9435fcc00968b5b",
+  "size": 25591908,
+  "notes": "",
   "sqlFiles": [],
   "envAdditionsSha256": "14d1e7dcb4f0cfe8e3cd774f6b5c9c9ed512f84c5dae10a7a16eb93db863609d",
   "requiresReinstall": false,
-  "createdAt": "2026-11-13T11:05:08.309Z",
-  "signature": "WfJIf/NbpySaqE3sKZWRrczSC7+rD/aX+ds1Jx8gmQHtdU9g/WW3luYNPwllYAKw1hfXN+ieFBYS8xa/8fSIAw=="
+  "createdAt": "2026-11-16T12:25:42.748Z",
+  "signature": "X3OUCkiIdbLbw7dSy2S59cmB8pjL4rLM52Hh37eHjJQfmqMsdu2k/5i8ghPc3vzjLWEqI93/eHk+kURgiLQQAQ=="
 }
