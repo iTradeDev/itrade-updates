@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "2.2.8",
-  "build": 56,
-  "packageUrl": "https://github.com/iTradeDev/itrade-updates/releases/download/v2.2.8-build56/iTradeDashboard_Update_V2.2.8_build56.zip",
-  "sha256": "837ad632de2a37f532508ae12e0b2a91fc2313f981507557d5aacfd59b777484",
-  "size": 25593457,
-  "notes": "added thousand separator for grid widget",
+  "version": "2.2.10",
+  "build": 58,
+  "packageUrl": "https://github.com/iTradeDev/itrade-updates/releases/download/v2.2.10-build58/iTradeDashboard_Update_V2.2.10_build58.zip",
+  "sha256": "515056e35c419642e9886ca3aa63c2befb8a277c1b2bdaab6c50dbeb856eb9c7",
+  "size": 26456245,
+  "notes": "",
   "sqlFiles": [],
   "envAdditionsSha256": "14d1e7dcb4f0cfe8e3cd774f6b5c9c9ed512f84c5dae10a7a16eb93db863609d",
   "requiresReinstall": false,
-  "createdAt": "2026-12-05T07:32:59.680Z",
-  "signature": "0mgk51iFbwiquzGg5rNciZnJEatGKg3l0gSUY5aJ3Xr13VP2ncx51rMCJixiwywcawqL6uP9Txry5aiWxjYaDA=="
+  "createdAt": "2026-12-08T04:55:15.666Z",
+  "signature": "H0szfPsy0KXJWILXk6ti0jCqxnnAV0toAcjkeLoQkvq4ovb8qS7mkuxTBdyT1C0drkULdGI+AL/S5AJbhrrSDw=="
 }
